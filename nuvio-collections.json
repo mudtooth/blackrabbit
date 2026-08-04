@@ -1,1 +1,2221 @@
-[{"focusGlowEnabled":false,"folders":[{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://i.imgur.com/R1LOYMp.jpeg","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/213-netflix/backdrops/t2_flat_1080p.jpg?raw\u003dtrue","hideTitle":true,"id":"folder-WFGY1XPD","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"8"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"8"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"8"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"8"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":1000,"watchRegion":"US","withWatchProviders":"8"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":1000,"watchRegion":"US","withWatchProviders":"8"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"Netflix","titleLogoUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/213-netflix/logos/color/213_color_1.png?raw\u003dtrue"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/b59babf1.webp","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/1899-hbo-max/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-OA4T8NYO","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"1825"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"1825"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"1825"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"1825"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":500,"watchRegion":"US","withWatchProviders":"1825"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":500,"watchRegion":"US","withWatchProviders":"1825"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"HBO Max","titleLogoUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/6e4c10d3.webp"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://i.imgur.com/zrpgZy9.jpeg","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/9-amazon-prime-video/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-AT8KYHZO","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"9"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"9"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"9"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"9"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":1000,"watchRegion":"US","withWatchProviders":"9"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":1000,"watchRegion":"US","withWatchProviders":"9"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"Prime Video","titleLogoUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/f9b1d40a.webp"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://i.imgur.com/5lQRL5a.jpeg","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/2552-apple-tv/backdrops/t2_flat_1080p.jpg?raw\u003dtrue","hideTitle":true,"id":"folder-IQTF27K8","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"350"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"350"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":5.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"350"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":5.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"350"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":200,"watchRegion":"US","withWatchProviders":"350"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":200,"watchRegion":"US","withWatchProviders":"350"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"Apple TV+","titleLogoUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/2552-apple-tv/logos/color/2552_color_1.png?raw\u003dtrue"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://i.imgur.com/XdhBQ9k.jpeg","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/2303-paramount-plus-premium/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-ILJM8PD0","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"582"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"582"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"582"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"582"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":500,"watchRegion":"US","withWatchProviders":"582"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":500,"watchRegion":"US","withWatchProviders":"582"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"Paramount+","titleLogoUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/4330-paramount/logos/color/4330_color_2.png?raw\u003dtrue"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/b8c0d25b.webp","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/337-disney-plus/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-8ZBZOMW9","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"337"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"337"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"337"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"337"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":200,"watchRegion":"US","withWatchProviders":"337"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":200,"watchRegion":"US","withWatchProviders":"337"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"Disney+","titleLogoUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/2739-disney/logos/color/2739_color_4.png?raw\u003dtrue"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://i.imgur.com/gzbmfuC.jpeg","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/15-hulu/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-LN9SPMQN","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"15"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"15"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"15"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"15"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":500,"watchRegion":"US","withWatchProviders":"15"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":500,"watchRegion":"US","withWatchProviders":"15"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"Hulu","titleLogoUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/453-hulu/logos/color/453_color_1.png?raw\u003dtrue"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://i.imgur.com/7LC2KDp.jpeg","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/386-peacock-premium/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-9YQK1ZF1","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"386"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"386"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"386"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"386"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":300,"watchRegion":"US","withWatchProviders":"386"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":300,"watchRegion":"US","withWatchProviders":"386"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"Peacock","titleLogoUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/3353-peacock/logos/color/3353_color_1.png?raw\u003dtrue"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/9e92f9b6.webp","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/43-starz/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-9B3VK7AU","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"43"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"43"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":5.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"43"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":5.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"43"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":200,"watchRegion":"US","withWatchProviders":"43"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":200,"watchRegion":"US","withWatchProviders":"43"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"Starz","titleLogoUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/262762fd.webp"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/d490e713.webp","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/34-mgm-plus/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-6S0KR2JH","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"34"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"34"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"34"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":5.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"34"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":7.0,"voteCountGte":500,"watchRegion":"US","withWatchProviders":"34"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":200,"watchRegion":"US","withWatchProviders":"34"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"MGM+","titleLogoUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/6219-mgm/logos/color/6219_color_1.png?raw\u003dtrue"},{"catalogSources":[],"coverEmoji":"","coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/99e24ce1.webp","focusGifEnabled":false,"focusGifUrl":"","heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/99-shudder/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-OKRSGYYC","sources":[{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"99"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"New Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteCountGte":5,"watchRegion":"US","withWatchProviders":"99"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"New Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":5.0,"voteCountGte":50,"watchRegion":"US","withWatchProviders":"99"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":5.0,"voteCountGte":50,"watchRegion":"US","withWatchProviders":"99"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"99"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbSourceType":"DISCOVER"},{"filters":{"voteAverageGte":6.0,"voteCountGte":100,"watchRegion":"US","withWatchProviders":"99"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"Shudder","titleLogoUrl":"https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/companies/142877-shudder/logos/color/142877_color_1.png?raw\u003dtrue"}],"id":"collection-erfs5gwk-community","pinToTop":true,"showAllTab":false,"title":"Streaming Platforms","viewMode":"FOLLOW_LAYOUT"},{"focusGlowEnabled":false,"folders":[{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/f07d1484.webp","focusGifEnabled":true,"focusGifUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/2020s.gif?raw\u003dtrue","heroBackdropUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/5380d085.webp","hideTitle":true,"id":"folder-N0O4TY4I","sources":[{"filters":{"releaseDateGte":"2020-01-01","releaseDateLte":"2029-12-31","voteAverageGte":6.0,"voteCountGte":1000,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Movies 2020s","tmdbSourceType":"DISCOVER"},{"filters":{"releaseDateGte":"2020-01-01","releaseDateLte":"2029-12-31","voteAverageGte":6.0,"voteCountGte":500,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Series 2020s","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"2020s Movies","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/2020s%20Movies/2020s%20Movies_Logo.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/9cb570e8.webp","focusGifEnabled":true,"focusGifUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/2010s.gif?raw\u003dtrue","heroBackdropUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/b9998ca6.webp","hideTitle":true,"id":"folder-RTDIH0YV","sources":[{"filters":{"releaseDateGte":"2010-01-01","releaseDateLte":"2019-12-31","voteAverageGte":6.0,"voteCountGte":1000,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Movies 2010s","tmdbSourceType":"DISCOVER"},{"filters":{"releaseDateGte":"2010-01-01","releaseDateLte":"2019-12-31","voteAverageGte":6.0,"voteCountGte":500,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Series 2010s","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"10s Movies","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/10s%20Movies/10s%20Movies_Logo.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/4449e62a.webp","focusGifEnabled":true,"focusGifUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/2000s.gif?raw\u003dtrue","heroBackdropUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/5284176b.webp","hideTitle":true,"id":"folder-NEK4LQ1T","sources":[{"filters":{"releaseDateGte":"2000-01-01","releaseDateLte":"2009-12-31","voteAverageGte":6.0,"voteCountGte":1000,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Movies 2000s","tmdbSourceType":"DISCOVER"},{"filters":{"releaseDateGte":"2000-01-01","releaseDateLte":"2009-12-31","voteAverageGte":6.0,"voteCountGte":500,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Series 2000s","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"00s Movies","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/00s%20Movies/00s%20Movies_Logo.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/712f6a02.webp","focusGifEnabled":true,"focusGifUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1990s.gif?raw\u003dtrue","heroBackdropUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/716e420c.webp","hideTitle":true,"id":"folder-VMYWM6ZK","sources":[{"filters":{"releaseDateGte":"1990-01-01","releaseDateLte":"1999-12-31","voteAverageGte":6.0,"voteCountGte":1000,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Movies 1990s","tmdbSourceType":"DISCOVER"},{"filters":{"releaseDateGte":"1990-01-01","releaseDateLte":"1999-12-31","voteAverageGte":6.0,"voteCountGte":500,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Series 1990s","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"90s Movies","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/90s%20Movies/90s%20Movies_Logo.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/3583b980.webp","focusGifEnabled":true,"focusGifUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1980s.gif?raw\u003dtrue","heroBackdropUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/5a84d318.webp","hideTitle":true,"id":"folder-8CFPI44Q","sources":[{"filters":{"releaseDateGte":"1980-01-01","releaseDateLte":"1989-12-31","voteAverageGte":6.0,"voteCountGte":500,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Movies 1980s","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"80s Movies","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/80s%20Movies/80s%20Movies_Logo.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/7ab327a6.webp","focusGifEnabled":true,"focusGifUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1970s.gif?raw\u003dtrue","heroBackdropUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/afa4019c.webp","hideTitle":true,"id":"folder-FXPDJY5T","sources":[{"filters":{"releaseDateGte":"1970-01-01","releaseDateLte":"1979-12-31","voteAverageGte":6.0,"voteCountGte":500,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Movies 1970s","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"70s Movies","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/70s%20Movies/70s%20Movies_Logo.png"},{"catalogSources":[],"coverImageUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1960s.gif?raw\u003dtrue","focusGifEnabled":true,"focusGifUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1960s.gif?raw\u003dtrue","heroBackdropUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/backdrop/1960s.jpg?raw\u003dtrue","hideTitle":true,"id":"folder-NEW60SMO","sources":[{"filters":{"releaseDateGte":"1960-01-01","releaseDateLte":"1969-12-31","voteAverageGte":6.0,"voteCountGte":500,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Movies 1960s","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"60s Movies","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/60s%20Movies/60s%20Movies_Logo.png"},{"catalogSources":[],"coverImageUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/cover/1950s.jpg?raw\u003dtrue","focusGifEnabled":true,"focusGifUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1950s.gif?raw\u003dtrue","heroBackdropUrl":"https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/backdrop/1950s.jpg?raw\u003dtrue","hideTitle":true,"id":"folder-NEW50SMO","sources":[{"filters":{"releaseDateGte":"1950-01-01","releaseDateLte":"1959-12-31","voteAverageGte":6.0,"voteCountGte":500,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Most Popular Movies 1950s","tmdbSourceType":"DISCOVER"}],"tileShape":"LANDSCAPE","title":"50s Movies","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/50s%20Movies/50s%20Movies_Logo.png"}],"id":"collection-y2hqbz5i-community","pinToTop":false,"showAllTab":true,"title":"Decades","viewMode":"FOLLOW_LAYOUT"},{"focusGlowEnabled":false,"folders":[{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/67a54fdf.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/420-marvel-studios/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-CYHIQOKR","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":420,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":420,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":420,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"Recent Series","tmdbId":420,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbId":420,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbId":420,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Marvel Studios","titleLogoUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/420-marvel-studios/logos/color/420_color_1.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/eb3ea02f.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/429-dc/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-J66S9Y7E","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":429,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":429,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":429,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"Recent Series","tmdbId":429,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbId":429,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbId":429,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"DC","titleLogoUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/429-dc/logos/color/429_color_1.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/399ea613.webp","focusGifEnabled":false,"heroBackdropUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/c0f5a6ef.webp","hideTitle":true,"id":"folder-4OZG50Y4","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":6125,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":6125,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":6125,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Walt Disney Studio","titleLogoUrl":"https://media.themoviedb.org/t/p/h100_filter(negate,000,666)/8bH86UPmMP8hlITzXV3XgV9eaAc.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/01ca52c7.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/3-pixar/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-2XGVUWET","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":3,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":3,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":3,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Pixar","titleLogoUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/5467bf25.webp"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/532da5e0.webp","focusGifEnabled":false,"heroBackdropUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/91b18b9b.webp","hideTitle":true,"id":"folder-2KA1KP6V","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":174,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":174,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":174,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Warner Bros. Entertainment","titleLogoUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/0fef5ba4.webp"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/50e0231c.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/33-universal-pictures/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-IAL16XW3","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":33,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":33,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":33,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Universal Pictures","titleLogoUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/33-universal-pictures/logos/color/33_color_1.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/f0b7cba7.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/4-paramount-pictures/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-A59XSVAT","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":4,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":4,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":4,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Paramount Pictures","titleLogoUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/5b28dc9b.webp"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/a113a652.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/127928-20th-century-studios/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-ZDYYVMWR","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":127928,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":127928,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":127928,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"20th Century Studios","titleLogoUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/127928-20th-century-studios/logos/white/127928_white_1.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/59095acb.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/41077-a24/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-4ZV8HZGY","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":41077,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":41077,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":41077,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"Recent Series","tmdbId":41077,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbId":41077,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbId":41077,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"A24","titleLogoUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/41077-a24/logos/color/41077_color_1.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/f85766ed.webp","focusGifEnabled":true,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/3172-blumhouse-productions/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-BNC84SJ4","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":3172,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":3172,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":3172,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Blumhouse Productions","titleLogoUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/3172-blumhouse-productions/logos/white/3172_white_1.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/07b05be8.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/6704-illumination/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-79DVGTP9","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":6704,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":6704,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":6704,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Illumination","titleLogoUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/6704-illumination/logos/white/6704_white_1.png"},{"catalogSources":[],"coverImageUrl":"https://i.imgur.com/HK9oP0V.png","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/7-dreamworks-pictures/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-9ZZK6A6C","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":7,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":7,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":7,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"DreamWorks Pictures","titleLogoUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/7-dreamworks-pictures/logos/white/7_white_1.png"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/f878e71e.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/1632-lionsgate/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-HIU1YFQA","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":1632,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":1632,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":1632,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Lionsgate","titleLogoUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/1a3665ce.webp"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/434d7008.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/21-metro-goldwyn-mayer/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-V0MRWXHJ","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":21,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":21,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":21,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"MGM","titleLogoUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/21-metro-goldwyn-mayer/logos/color/21_color_1.png"},{"catalogSources":[],"coverImageUrl":"https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/screenshot_2024_08_18_at_10207pm_2.png","focusGifEnabled":false,"heroBackdropUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/8c44ae22.webp","hideTitle":true,"id":"folder-5VIHLY7Y","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":12,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":12,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":12,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"New Line Cinema","titleLogoUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/8b14f5c3.webp"},{"catalogSources":[],"coverImageUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/ff1124ea.webp","focusGifEnabled":false,"heroBackdropUrl":"https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/1-lucasfilm-ltd/backdrops/t2_flat_1080p.jpg","hideTitle":true,"id":"folder-ZVTA71KC","sources":[{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"primary_release_date.desc","title":"Recent Movies","tmdbId":1,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Movies","tmdbId":1,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"MOVIE","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Movies","tmdbId":1,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":10,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"first_air_date.desc","title":"Recent Series","tmdbId":1,"tmdbSourceType":"COMPANY"},{"filters":{"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"popularity.desc","title":"Popular Series","tmdbId":1,"tmdbSourceType":"COMPANY"},{"filters":{"voteCountGte":200,"withOriginalLanguage":"en"},"mediaType":"TV","provider":"tmdb","sortBy":"vote_average.desc","title":"Top Rated Series","tmdbId":1,"tmdbSourceType":"COMPANY"}],"tileShape":"LANDSCAPE","title":"Lucasfilm Ltd.","titleLogoUrl":"https://imkaptain.github.io/nuvio-assets/assets/images/61c42f64.webp"}],"id":"collection-xb14sda2-community","pinToTop":false,"showAllTab":true,"title":"Studios","viewMode":"FOLLOW_LAYOUT"},{"focusGlowEnabled":false,"folders":[{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Adam_Sandler/Adam_Sandler_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Adam_Sandler/Adam_Sandler_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Adam_Sandler/Adam_Sandler_Background.jpg","hideTitle":false,"id":"folder-WBL5AUA4","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819170},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819170},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819170}],"tileShape":"POSTER","title":"Adam Sandler","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Adam_Sandler_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Angelina_Jolie/Angelina_Jolie_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Angelina_Jolie/Angelina_Jolie_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Angelina_Jolie/Angelina_Jolie_Background.jpg","hideTitle":false,"id":"folder-1VGWJJJB","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819172},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819172},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819172}],"tileShape":"POSTER","title":"Angelina Jolie","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Angelina_Jolie_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Anne_Hathaway/Anne_Hathaway_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Anne_Hathaway/Anne_Hathaway_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Anne_Hathaway/Anne_Hathaway_Background.jpg","hideTitle":false,"id":"folder-NOGR7OHV","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819173},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819173},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819173}],"tileShape":"POSTER","title":"Anne Hathaway","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Anne_Hathaway_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Arnold_Schwarzenegger/Arnold_Schwarzenegger_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Arnold_Schwarzenegger/Arnold_Schwarzenegger_Hover.gif","heroBackdropUrl":"https://image.tmdb.org/t/p/original/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg","hideTitle":false,"id":"folder-9TH1MOBW","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819177},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819177},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819177}],"tileShape":"POSTER","title":"Arnold Schwarzenegger","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Arnold_Schwarzenegger_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Ben_Stiller/Ben_Stiller_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Ben_Stiller/Ben_Stiller_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Ben_Stiller/Ben_Stiller_Background.jpg","hideTitle":false,"id":"folder-Z09ZKDSZ","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819182},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819182},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819182}],"tileShape":"POSTER","title":"Ben Stiller","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Ben_Stiller_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Benedict_Cumberbatch/Benedict_Cumberbatch_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Benedict_Cumberbatch/Benedict_Cumberbatch_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Benedict_Cumberbatch/Benedict_Cumberbatch_Background.jpg","hideTitle":false,"id":"folder-MFLI0FMD","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819188},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819191},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819188},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819191},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819188},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819191}],"tileShape":"POSTER","title":"Benedict Cumberbatch","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Benedict_Cumberbatch_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Bill_Murray/Bill_Murray_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Bill_Murray/Bill_Murray_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Bill_Murray/Bill_Murray_Background.jpg","hideTitle":false,"id":"folder-Z7DBVRV0","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819196},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819197},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819196},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819197},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819196},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819197}],"tileShape":"POSTER","title":"Bill Murray","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Bill_Murray_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Brad_Pitt/Brad_Pitt_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Brad_Pitt/Brad_Pitt_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Brad_Pitt/Brad_Pitt_Background.jpg","hideTitle":false,"id":"folder-PXIZD054","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819198},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819198},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819198}],"tileShape":"POSTER","title":"Brad Pitt","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Brad_Pitt_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Channing_Tatum/Channing_Tatum_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Channing_Tatum/Channing_Tatum_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Channing_Tatum/Channing_Tatum_Background.jpg","hideTitle":false,"id":"folder-TQ46STUW","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819200},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819200},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819200}],"tileShape":"POSTER","title":"Channing Tatum","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Channing_Tatum_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Christian_Bale/Christian_Bale_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Christian_Bale/Christian_Bale_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Christian_Bale/Christian_Bale_Background.jpg","hideTitle":false,"id":"folder-8TAZ6A0Q","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819202},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819202},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819202}],"tileShape":"POSTER","title":"Christian Bale","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Christian_Bale_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Chuck_Norris/Chuck_Norris_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Chuck_Norris/Chuck_Norris_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Chuck_Norris/Chuck_Norris_Background.jpg","hideTitle":false,"id":"folder-UUYB9RPU","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819204},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819204},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819204}],"tileShape":"POSTER","title":"Chuck Norris","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Chuck_Norris_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Clint_Eastwood/Clint_Eastwood_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Clint_Eastwood/Clint_Eastwood_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Clint_Eastwood/Clint_Eastwood_Background.jpg","hideTitle":false,"id":"folder-PL4P3B1Q","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819208},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819208},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819208}],"tileShape":"POSTER","title":"Clint Eastwood","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Clint_Eastwood_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Daniel_Craig/Daniel_Craig_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Daniel_Craig/Daniel_Craig_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Daniel_Craig/Daniel_Craig_Background.jpg","hideTitle":false,"id":"folder-D5RGZ3VR","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819217},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819217},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819217}],"tileShape":"POSTER","title":"Daniel Craig","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Daniel_Craig_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Denzel_Washington/Denzel_Washington_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Denzel_Washington/Denzel_Washington_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Denzel_Washington/Denzel_Washington_Background.jpg","hideTitle":false,"id":"folder-ONAK2C9N","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819220},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819220},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819220}],"tileShape":"POSTER","title":"Denzel Washington","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Denzel_Washington_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Dwayne_Johnson/Dwayne_Johnson_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Dwayne_Johnson/Dwayne_Johnson_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Dwayne_Johnson/Dwayne_Johnson_Background.jpg","hideTitle":false,"id":"folder-07R890RD","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819224},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819224},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819224}],"tileShape":"POSTER","title":"Dwayne Johnson","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Dwayne_Johnson_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Emma_Stone/Emma_Stone_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Emma_Stone/Emma_Stone_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Emma_Stone/Emma_Stone_Background.jpg","hideTitle":false,"id":"folder-L7XT7A7L","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819228},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819228},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819228}],"tileShape":"POSTER","title":"Emma Stone","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Emma_Stone_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Florence_Pugh/Florence_Pugh_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Florence_Pugh/Florence_Pugh_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Florence_Pugh/Florence_Pugh_Background.jpg","hideTitle":false,"id":"folder-D3DK695R","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819230},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819231},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819230},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819231},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819230},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819231}],"tileShape":"POSTER","title":"Florence Pugh","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Florence_Pugh_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/George_Clooney/George_Clooney_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/George_Clooney/George_Clooney_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/George_Clooney/George_Clooney_Background.jpg","hideTitle":false,"id":"folder-4XRKGC82","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819232},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819233},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819232},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819233},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819232},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819233}],"tileShape":"POSTER","title":"George Clooney","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/George_Clooney_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Harrison_Ford/Harrison_Ford_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Harrison_Ford/Harrison_Ford_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Harrison_Ford/Harrison_Ford_Background.jpg","hideTitle":false,"id":"folder-2EIXDR4B","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819240},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819240},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819240}],"tileShape":"POSTER","title":"Harrison Ford","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Harrison_Ford_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jack_Black/Jack_Black_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jack_Black/Jack_Black_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jack_Black/Jack_Black_Background.jpg","hideTitle":false,"id":"folder-J1WUV8FO","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819242},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819243},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819242},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819243},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819242},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819243}],"tileShape":"POSTER","title":"Jack Black","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Jack_Black_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jackie_Chan/Jackie_Chan_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jackie_Chan/Jackie_Chan_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jackie_Chan/Jackie_Chan_Background.jpg","hideTitle":false,"id":"folder-Z59AJUYO","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819246},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819246},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819246}],"tileShape":"POSTER","title":"Jackie Chan","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Jackie_Chan_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jake_Gyllenhaal/Jake_Gyllenhaal_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jake_Gyllenhaal/Jake_Gyllenhaal_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jake_Gyllenhaal/Jake_Gyllenhaal_Background.jpg","hideTitle":false,"id":"folder-4FJLTWYG","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819248},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819248},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819248}],"tileShape":"POSTER","title":"Jake Gyllenhaal","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Jake_Gyllenhaal_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jason_Statham/Jason_Statham_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jason_Statham/Jason_Statham_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jason_Statham/Jason_Statham_Background.jpg","hideTitle":false,"id":"folder-D8PPUHIE","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819256},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819256},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819256}],"tileShape":"POSTER","title":"Jason Statham","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Jason_Statham_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jenna_Ortega/Jenna_Ortega_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jenna_Ortega/Jenna_Ortega_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jenna_Ortega/Jenna_Ortega_Background.jpg","hideTitle":false,"id":"folder-O3OG8E01","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819257},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819258},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819257},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819258},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819257},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819258}],"tileShape":"POSTER","title":"Jenna Ortega","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Jenna_Ortega_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jennifer_Aniston/Jennifer_Aniston_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jennifer_Aniston/Jennifer_Aniston_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jennifer_Aniston/Jennifer_Aniston_Background.jpg","hideTitle":false,"id":"folder-Z5XYMZS1","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819259},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819260},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819259},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819260},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819259},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819260}],"tileShape":"POSTER","title":"Jennifer Aniston","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Jennifer_Aniston_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jennifer_Lawrence/Jennifer_Lawrence_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jennifer_Lawrence/Jennifer_Lawrence_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jennifer_Lawrence/Jennifer_Lawrence_Background.jpg","hideTitle":false,"id":"folder-VWMVWLSM","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819261},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819261},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819261}],"tileShape":"POSTER","title":"Jennifer Lawrence","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Jennifer_Lawrence_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jim_Carrey/Jim_Carrey_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jim_Carrey/Jim_Carrey_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jim_Carrey/Jim_Carrey_Background.jpg","hideTitle":false,"id":"folder-Q1HEIV6U","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819265},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819265},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819265}],"tileShape":"POSTER","title":"Jim Carrey","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Jim_Carrey_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Johnny_Depp/Johnny_Depp_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Johnny_Depp/Johnny_Depp_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Johnny_Depp/Johnny_Depp_Background.jpg","hideTitle":false,"id":"folder-O8QPCGH2","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819271},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819271},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819271}],"tileShape":"POSTER","title":"Johnny Depp","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Johnny_Depp_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jonah_Hill/Jonah_Hill_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jonah_Hill/Jonah_Hill_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Jonah_Hill/Jonah_Hill_Background.jpg","hideTitle":false,"id":"folder-M16Q1W2H","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819277},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819277},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819277}],"tileShape":"POSTER","title":"Jonah Hill","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Jonah_Hill_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Julia_Roberts/Julia_Roberts_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Julia_Roberts/Julia_Roberts_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Julia_Roberts/Julia_Roberts_Background.jpg","hideTitle":false,"id":"folder-2IAN1H6H","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819279},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819279},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819279}],"tileShape":"POSTER","title":"Julia Roberts","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Julia_Roberts_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Katherine_Heigl/Katherine_Heigl_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Katherine_Heigl/Katherine_Heigl_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Katherine_Heigl/Katherine_Heigl_Background.jpg","hideTitle":false,"id":"folder-1GMOXRXX","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819281},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819282},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819281},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819282},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819281},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819282}],"tileShape":"POSTER","title":"Katherine Heigl","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Katherine_Heigl_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Leonardo_DiCaprio/Leonardo_DiCaprio_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Leonardo_DiCaprio/Leonardo_DiCaprio_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Leonardo_DiCaprio/Leonardo_DiCaprio_Background.jpg","hideTitle":false,"id":"folder-KAF08LH9","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819283},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819283},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819283}],"tileShape":"POSTER","title":"Leonardo DiCaprio","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Leonardo_DiCaprio_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Lily_Collins/Lily_Collins_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Lily_Collins/Lily_Collins_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Lily_Collins/Lily_Collins_Background.jpg","hideTitle":false,"id":"folder-Y6IIBR23","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819285},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819285},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819285}],"tileShape":"POSTER","title":"Lily Collins","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Lily_Collins_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Margot_Robbie/Margot_Robbie_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Margot_Robbie/Margot_Robbie_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Margot_Robbie/Margot_Robbie_Background.jpg","hideTitle":false,"id":"folder-VQNWN8GV","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819287},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819287},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819287}],"tileShape":"POSTER","title":"Margot Robbie","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Margot_Robbie_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Matt_Damon/Matt_Damon_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Matt_Damon/Matt_Damon_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Matt_Damon/Matt_Damon_Background.jpg","hideTitle":false,"id":"folder-TYX4G5P3","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819291},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819291},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819291}],"tileShape":"POSTER","title":"Matt Damon","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Matt_Damon_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Matthew_McConaughey/Matthew_McConaughey_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Matthew_McConaughey/Matthew_McConaughey_Hover.gif","heroBackdropUrl":"https://image.tmdb.org/t/p/original/2ssWTSVklAEc98frZUQhgtGHx7s.jpg","hideTitle":false,"id":"folder-TR8NRI88","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819295},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819295},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819295}],"tileShape":"POSTER","title":"Matthew McConaughey","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Matthew_McConaughey_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Melissa_McCarthy/Melissa_McCarthy_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Melissa_McCarthy/Melissa_McCarthy_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Melissa_McCarthy/Melissa_McCarthy_Background.jpg","hideTitle":false,"id":"folder-1L09X3YR","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819301},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819304},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819301},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819304},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819301},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819304}],"tileShape":"POSTER","title":"Melissa McCarthy","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Melissa_McCarthy_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Meryl_Streep/Meryl_Streep_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Meryl_Streep/Meryl_Streep_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Meryl_Streep/Meryl_Streep_Background.jpg","hideTitle":false,"id":"folder-6WUONCAR","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819307},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819308},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819307},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819308},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819307},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819308}],"tileShape":"POSTER","title":"Meryl Streep","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Meryl_Streep_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Michael_Herbig/Michael_Herbig_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Michael_Herbig/Michael_Herbig_Hover.gif","heroBackdropUrl":"https://image.tmdb.org/t/p/original/cvxv0u07o3NWsiQX4LngJLejWJ7.jpg","hideTitle":false,"id":"folder-6QKXQ0P3","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819309},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819309},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819309}],"tileShape":"POSTER","title":"Michael Herbig","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Michael_Herbig_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Mila_Kunis/Mila_Kunis_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Mila_Kunis/Mila_Kunis_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Mila_Kunis/Mila_Kunis_Background.jpg","hideTitle":false,"id":"folder-Q5ZZ4IJQ","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819312},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819312},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819312}],"tileShape":"POSTER","title":"Mila Kunis","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Mila_Kunis_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Millie_Bobby_Brown/Millie_Bobby_Brown_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Millie_Bobby_Brown/Millie_Bobby_Brown_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Millie_Bobby_Brown/Millie_Bobby_Brown_Background.jpg","hideTitle":false,"id":"folder-I3VIBXVB","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819316},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819316},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819316}],"tileShape":"POSTER","title":"Millie Bobby Brown","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Millie_Bobby_Brown_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Morgan_Freeman/Morgan_Freeman_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Morgan_Freeman/Morgan_Freeman_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Morgan_Freeman/Morgan_Freeman_Background.jpg","hideTitle":false,"id":"folder-JNCCEB8T","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819320},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819320},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819320}],"tileShape":"POSTER","title":"Morgan Freeman","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Morgan_Freeman_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Nicolas_Cage/Nicolas_Cage_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Nicolas_Cage/Nicolas_Cage_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Nicolas_Cage/Nicolas_Cage_Background.jpg","hideTitle":false,"id":"folder-CGWEX5NT","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819322},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819322},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819322}],"tileShape":"POSTER","title":"Nicolas Cage","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Nicolas_Cage_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Nicole_Kidman/Nicole_Kidman_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Nicole_Kidman/Nicole_Kidman_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Nicole_Kidman/Nicole_Kidman_Background.jpg","hideTitle":false,"id":"folder-3V7BIKDZ","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819324},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819329},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819324},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819329},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819324},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819329}],"tileShape":"POSTER","title":"Nicole Kidman","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Nicole_Kidman_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Owen_Wilson/Owen_Wilson_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Owen_Wilson/Owen_Wilson_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Owen_Wilson/Owen_Wilson_Background.jpg","hideTitle":false,"id":"folder-LJ6K6WQ4","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819333},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819333},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819333}],"tileShape":"POSTER","title":"Owen Wilson","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Owen_Wilson_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Reese_Witherspoon/Reese_Witherspoon_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Reese_Witherspoon/Reese_Witherspoon_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Reese_Witherspoon/Reese_Witherspoon_Background.jpg","hideTitle":false,"id":"folder-TDL8CIHS","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819337},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819337},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819337}],"tileShape":"POSTER","title":"Reese Witherspoon","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Reese_Witherspoon_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://github.com/ImKaptain/nuvio-assets/raw/main/Actors/Robert_Downey_Jr/Robert_Downey_Jr._Base.png","focusGifEnabled":true,"focusGifUrl":"https://github.com/ImKaptain/nuvio-assets/raw/main/Actors/Robert_Downey_Jr/Robert_Downey_Jr._Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Robert_Downey_Jr./Robert_Downey_Jr._Background.jpg","hideTitle":false,"id":"folder-TWR66N19","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819339},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819339},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819339}],"tileShape":"POSTER","title":"Robert Downey Jr.","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Robert_Downey_Jr__TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Robin_Williams/Robin_Williams_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Robin_Williams/Robin_Williams_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Robin_Williams/Robin_Williams_Background.jpg","hideTitle":false,"id":"folder-FJZ84GA3","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819341},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819341},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819341}],"tileShape":"POSTER","title":"Robin Williams","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Robin_Williams_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Ryan_Reynolds/Ryan_Reynolds_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Ryan_Reynolds/Ryan_Reynolds_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Ryan_Reynolds/Ryan_Reynolds_Background.jpg","hideTitle":false,"id":"folder-1WLIGD5C","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819343},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819343},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819343}],"tileShape":"POSTER","title":"Ryan Reynolds","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Ryan_Reynolds_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Samuel_L._Jackson/Samuel_L._Jackson_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Samuel_L._Jackson/Samuel_L._Jackson_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Samuel_L._Jackson/Samuel_L._Jackson_Background.jpg","hideTitle":false,"id":"folder-DVIHJC86","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819345},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819346},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819345},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819346},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819345},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819346}],"tileShape":"POSTER","title":"Samuel L. Jackson","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Samuel_L__Jackson_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Sandra_Bullock/Sandra_Bullock_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Sandra_Bullock/Sandra_Bullock_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Sandra_Bullock/Sandra_Bullock_Background.jpg","hideTitle":false,"id":"folder-H1P5FUH1","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819347},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819347},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819347}],"tileShape":"POSTER","title":"Sandra Bullock","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Sandra_Bullock_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Steve_Carell/Steve_Carell_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Steve_Carell/Steve_Carell_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Steve_Carell/Steve_Carell_Background.jpg","hideTitle":false,"id":"folder-9QHTMQDZ","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819349},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819352},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819349},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819352},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819349},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819352}],"tileShape":"POSTER","title":"Steve Carell","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Steve_Carell_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Sydney_Sweeney/Sydney_Sweeney_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Sydney_Sweeney/Sydney_Sweeney_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Sydney_Sweeney/Sydney_Sweeney_Background.jpg","hideTitle":false,"id":"folder-QQ7P8T6J","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819355},{"mediaType":"TV","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Series","traktListId":34819356},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819355},{"mediaType":"TV","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Series","traktListId":34819356},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819355},{"mediaType":"TV","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Series","traktListId":34819356}],"tileShape":"POSTER","title":"Sydney Sweeney","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Sydney_Sweeney_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Sylvester_Stallone/Sylvester_Stallone_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Sylvester_Stallone/Sylvester_Stallone_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Sylvester_Stallone/Sylvester_Stallone_Background.jpg","hideTitle":false,"id":"folder-C3Z55FSW","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819359},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819359},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819359}],"tileShape":"POSTER","title":"Sylvester Stallone","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Sylvester_Stallone_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Timoth_e_Chalamet/Timoth_e_Chalamet_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Timoth_e_Chalamet/Timoth_e_Chalamet_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Timoth_e_Chalamet/Timoth_e_Chalamet_Background.jpg","hideTitle":false,"id":"folder-I2BO9LZU","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819363},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819363},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819363}],"tileShape":"POSTER","title":"TimothÃ©e Chalamet","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Timoth_e_Chalamet_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Tom_Cruise/Tom_Cruise_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Tom_Cruise/Tom_Cruise_Hover.gif","heroBackdropUrl":"https://image.tmdb.org/t/p/original/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg","hideTitle":false,"id":"folder-ZISLC5VJ","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819365},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819365},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819365}],"tileShape":"POSTER","title":"Tom Cruise","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Tom_Cruise_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Tom_Holland/Tom_Holland_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Tom_Holland/Tom_Holland_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Tom_Holland/Tom_Holland_Background.jpg","hideTitle":false,"id":"folder-VN8TVG4M","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819368},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819368},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819368}],"tileShape":"POSTER","title":"Tom Holland","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Tom_Holland_TitleLogo.png"},{"catalogSources":[],"coverImageUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Zendaya/Zendaya_Base.png","focusGifEnabled":true,"focusGifUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Zendaya/Zendaya_Hover.gif","heroBackdropUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Actors/Zendaya/Zendaya_Background.jpg","hideTitle":false,"id":"folder-NCVWCX3E","sources":[{"mediaType":"MOVIE","provider":"trakt","sortBy":"popularity","sortHow":"desc","title":"Popular Movies","traktListId":34819372},{"mediaType":"MOVIE","provider":"trakt","sortBy":"rank","sortHow":"asc","title":"Top Rated Movies","traktListId":34819372},{"mediaType":"MOVIE","provider":"trakt","sortBy":"released","sortHow":"desc","title":"New Movies","traktListId":34819372}],"tileShape":"POSTER","title":"Zendaya","titleLogoUrl":"https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/TitleLogos/Zendaya_TitleLogo.png"}],"id":"collection-1ipjjwuo-community","pinToTop":false,"showAllTab":true,"title":"Actors","viewMode":"FOLLOW_LAYOUT"}]
+[
+  {
+    "focusGlowEnabled": false,
+    "folders": [
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://i.imgur.com/R1LOYMp.jpeg",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/213-netflix/backdrops/t2_flat_1080p.jpg?raw=true",
+        "hideTitle": true,
+        "id": "folder-WFGY1XPD",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "8"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "8"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "8"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "8"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 1000,
+              "watchRegion": "US",
+              "withWatchProviders": "8"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 1000,
+              "watchRegion": "US",
+              "withWatchProviders": "8"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Netflix",
+        "titleLogoUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/213-netflix/logos/color/213_color_1.png?raw=true"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/b59babf1.webp",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/1899-hbo-max/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-OA4T8NYO",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "1825"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "1825"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "1825"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "1825"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 500,
+              "watchRegion": "US",
+              "withWatchProviders": "1825"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 500,
+              "watchRegion": "US",
+              "withWatchProviders": "1825"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "HBO Max",
+        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/6e4c10d3.webp"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://i.imgur.com/zrpgZy9.jpeg",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/9-amazon-prime-video/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-AT8KYHZO",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "9"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "9"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "9"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "9"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 1000,
+              "watchRegion": "US",
+              "withWatchProviders": "9"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 1000,
+              "watchRegion": "US",
+              "withWatchProviders": "9"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Prime Video",
+        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/f9b1d40a.webp"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://i.imgur.com/5lQRL5a.jpeg",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/2552-apple-tv/backdrops/t2_flat_1080p.jpg?raw=true",
+        "hideTitle": true,
+        "id": "folder-IQTF27K8",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "350"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "350"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 5,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "350"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 5,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "350"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 200,
+              "watchRegion": "US",
+              "withWatchProviders": "350"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 200,
+              "watchRegion": "US",
+              "withWatchProviders": "350"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Apple TV+",
+        "titleLogoUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/2552-apple-tv/logos/color/2552_color_1.png?raw=true"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://i.imgur.com/XdhBQ9k.jpeg",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/2303-paramount-plus-premium/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-ILJM8PD0",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "582"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "582"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "582"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "582"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 500,
+              "watchRegion": "US",
+              "withWatchProviders": "582"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 500,
+              "watchRegion": "US",
+              "withWatchProviders": "582"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Paramount+",
+        "titleLogoUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/4330-paramount/logos/color/4330_color_2.png?raw=true"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/b8c0d25b.webp",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/337-disney-plus/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-8ZBZOMW9",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "337"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "337"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "337"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "337"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 200,
+              "watchRegion": "US",
+              "withWatchProviders": "337"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 200,
+              "watchRegion": "US",
+              "withWatchProviders": "337"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Disney+",
+        "titleLogoUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/2739-disney/logos/color/2739_color_4.png?raw=true"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://i.imgur.com/gzbmfuC.jpeg",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/15-hulu/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-LN9SPMQN",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "15"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "15"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "15"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "15"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 500,
+              "watchRegion": "US",
+              "withWatchProviders": "15"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 500,
+              "watchRegion": "US",
+              "withWatchProviders": "15"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Hulu",
+        "titleLogoUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/453-hulu/logos/color/453_color_1.png?raw=true"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://i.imgur.com/7LC2KDp.jpeg",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/386-peacock-premium/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-9YQK1ZF1",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "386"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "386"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "386"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "386"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 300,
+              "watchRegion": "US",
+              "withWatchProviders": "386"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 300,
+              "watchRegion": "US",
+              "withWatchProviders": "386"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Peacock",
+        "titleLogoUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/3353-peacock/logos/color/3353_color_1.png?raw=true"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/9e92f9b6.webp",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/43-starz/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-9B3VK7AU",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "43"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "43"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 5,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "43"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 5,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "43"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 200,
+              "watchRegion": "US",
+              "withWatchProviders": "43"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 200,
+              "watchRegion": "US",
+              "withWatchProviders": "43"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Starz",
+        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/262762fd.webp"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/d490e713.webp",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/34-mgm-plus/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-6S0KR2JH",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "34"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "34"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "34"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 5,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "34"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 7,
+              "voteCountGte": 500,
+              "watchRegion": "US",
+              "withWatchProviders": "34"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 200,
+              "watchRegion": "US",
+              "withWatchProviders": "34"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "MGM+",
+        "titleLogoUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/6219-mgm/logos/color/6219_color_1.png?raw=true"
+      },
+      {
+        "catalogSources": [],
+        "coverEmoji": "",
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/99e24ce1.webp",
+        "focusGifEnabled": false,
+        "focusGifUrl": "",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/providers/99-shudder/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-OKRSGYYC",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "99"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "New Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteCountGte": 5,
+              "watchRegion": "US",
+              "withWatchProviders": "99"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "New Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 5,
+              "voteCountGte": 50,
+              "watchRegion": "US",
+              "withWatchProviders": "99"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 5,
+              "voteCountGte": 50,
+              "watchRegion": "US",
+              "withWatchProviders": "99"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "99"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "voteAverageGte": 6,
+              "voteCountGte": 100,
+              "watchRegion": "US",
+              "withWatchProviders": "99"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Shudder",
+        "titleLogoUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/companies/142877-shudder/logos/color/142877_color_1.png?raw=true"
+      }
+    ],
+    "id": "collection-erfs5gwk-community",
+    "pinToTop": true,
+    "showAllTab": false,
+    "title": "Streaming Platforms",
+    "viewMode": "FOLLOW_LAYOUT"
+  },
+  {
+    "focusGlowEnabled": false,
+    "folders": [
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/67a54fdf.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/420-marvel-studios/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-CYHIQOKR",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 420,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 420,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 420,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "Recent Series",
+            "tmdbId": 420,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbId": 420,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbId": 420,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Marvel Studios",
+        "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/420-marvel-studios/logos/color/420_color_1.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/eb3ea02f.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/429-dc/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-J66S9Y7E",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 429,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 429,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 429,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "Recent Series",
+            "tmdbId": 429,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbId": 429,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbId": 429,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "DC",
+        "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/429-dc/logos/color/429_color_1.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/399ea613.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/c0f5a6ef.webp",
+        "hideTitle": true,
+        "id": "folder-4OZG50Y4",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 6125,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 6125,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 6125,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Walt Disney Studio",
+        "titleLogoUrl": "https://media.themoviedb.org/t/p/h100_filter(negate,000,666)/8bH86UPmMP8hlITzXV3XgV9eaAc.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/01ca52c7.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/3-pixar/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-2XGVUWET",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 3,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 3,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 3,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Pixar",
+        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/5467bf25.webp"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/532da5e0.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/91b18b9b.webp",
+        "hideTitle": true,
+        "id": "folder-2KA1KP6V",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 174,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 174,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 174,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Warner Bros. Entertainment",
+        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/0fef5ba4.webp"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/50e0231c.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/33-universal-pictures/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-IAL16XW3",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 33,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 33,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 33,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Universal Pictures",
+        "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/33-universal-pictures/logos/color/33_color_1.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/f0b7cba7.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/4-paramount-pictures/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-A59XSVAT",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 4,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 4,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 4,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Paramount Pictures",
+        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/5b28dc9b.webp"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/a113a652.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/127928-20th-century-studios/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-ZDYYVMWR",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 127928,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 127928,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 127928,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "20th Century Studios",
+        "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/127928-20th-century-studios/logos/white/127928_white_1.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/59095acb.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/41077-a24/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-4ZV8HZGY",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 41077,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 41077,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 41077,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "Recent Series",
+            "tmdbId": 41077,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbId": 41077,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbId": 41077,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "A24",
+        "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/41077-a24/logos/color/41077_color_1.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/f85766ed.webp",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/3172-blumhouse-productions/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-BNC84SJ4",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 3172,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 3172,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 3172,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Blumhouse Productions",
+        "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/3172-blumhouse-productions/logos/white/3172_white_1.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/07b05be8.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/6704-illumination/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-79DVGTP9",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 6704,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 6704,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 6704,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Illumination",
+        "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/6704-illumination/logos/white/6704_white_1.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://i.imgur.com/HK9oP0V.png",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/7-dreamworks-pictures/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-9ZZK6A6C",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 7,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 7,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 7,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "DreamWorks Pictures",
+        "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/7-dreamworks-pictures/logos/white/7_white_1.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/f878e71e.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/1632-lionsgate/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-HIU1YFQA",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 1632,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 1632,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 1632,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Lionsgate",
+        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/1a3665ce.webp"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/434d7008.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/21-metro-goldwyn-mayer/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-V0MRWXHJ",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 21,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 21,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 21,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "MGM",
+        "titleLogoUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/21-metro-goldwyn-mayer/logos/color/21_color_1.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/screenshot_2024_08_18_at_10207pm_2.png",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/8c44ae22.webp",
+        "hideTitle": true,
+        "id": "folder-5VIHLY7Y",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 12,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 12,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 12,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "New Line Cinema",
+        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/8b14f5c3.webp"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/ff1124ea.webp",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/bramst0ne/prism-wallpapers/main/collections/companies/1-lucasfilm-ltd/backdrops/t2_flat_1080p.jpg",
+        "hideTitle": true,
+        "id": "folder-ZVTA71KC",
+        "sources": [
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recent Movies",
+            "tmdbId": 1,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Movies",
+            "tmdbId": 1,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Movies",
+            "tmdbId": 1,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 10,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "first_air_date.desc",
+            "title": "Recent Series",
+            "tmdbId": 1,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Popular Series",
+            "tmdbId": 1,
+            "tmdbSourceType": "COMPANY"
+          },
+          {
+            "filters": {
+              "voteCountGte": 200,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "vote_average.desc",
+            "title": "Top Rated Series",
+            "tmdbId": 1,
+            "tmdbSourceType": "COMPANY"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "Lucasfilm Ltd.",
+        "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/61c42f64.webp"
+      }
+    ],
+    "id": "collection-xb14sda2-community",
+    "pinToTop": false,
+    "showAllTab": true,
+    "title": "Studios",
+    "viewMode": "FOLLOW_LAYOUT"
+  },
+  {
+    "focusGlowEnabled": false,
+    "folders": [
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/f07d1484.webp",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/2020s.gif?raw=true",
+        "heroBackdropUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/5380d085.webp",
+        "hideTitle": true,
+        "id": "folder-N0O4TY4I",
+        "sources": [
+          {
+            "filters": {
+              "releaseDateGte": "2020-01-01",
+              "releaseDateLte": "2029-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 1000,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Movies 2020s",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "releaseDateGte": "2020-01-01",
+              "releaseDateLte": "2029-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 500,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Series 2020s",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "2020s Movies",
+        "titleLogoUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/2020s%20Movies/2020s%20Movies_Logo.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/9cb570e8.webp",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/2010s.gif?raw=true",
+        "heroBackdropUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/b9998ca6.webp",
+        "hideTitle": true,
+        "id": "folder-RTDIH0YV",
+        "sources": [
+          {
+            "filters": {
+              "releaseDateGte": "2010-01-01",
+              "releaseDateLte": "2019-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 1000,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Movies 2010s",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "releaseDateGte": "2010-01-01",
+              "releaseDateLte": "2019-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 500,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Series 2010s",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "10s Movies",
+        "titleLogoUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/10s%20Movies/10s%20Movies_Logo.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/4449e62a.webp",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/2000s.gif?raw=true",
+        "heroBackdropUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/5284176b.webp",
+        "hideTitle": true,
+        "id": "folder-NEK4LQ1T",
+        "sources": [
+          {
+            "filters": {
+              "releaseDateGte": "2000-01-01",
+              "releaseDateLte": "2009-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 1000,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Movies 2000s",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "releaseDateGte": "2000-01-01",
+              "releaseDateLte": "2009-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 500,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Series 2000s",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "00s Movies",
+        "titleLogoUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/00s%20Movies/00s%20Movies_Logo.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/712f6a02.webp",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1990s.gif?raw=true",
+        "heroBackdropUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/716e420c.webp",
+        "hideTitle": true,
+        "id": "folder-VMYWM6ZK",
+        "sources": [
+          {
+            "filters": {
+              "releaseDateGte": "1990-01-01",
+              "releaseDateLte": "1999-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 1000,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Movies 1990s",
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "filters": {
+              "releaseDateGte": "1990-01-01",
+              "releaseDateLte": "1999-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 500,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "TV",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Series 1990s",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "90s Movies",
+        "titleLogoUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/90s%20Movies/90s%20Movies_Logo.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/3583b980.webp",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1980s.gif?raw=true",
+        "heroBackdropUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/5a84d318.webp",
+        "hideTitle": true,
+        "id": "folder-8CFPI44Q",
+        "sources": [
+          {
+            "filters": {
+              "releaseDateGte": "1980-01-01",
+              "releaseDateLte": "1989-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 500,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Movies 1980s",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "80s Movies",
+        "titleLogoUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/80s%20Movies/80s%20Movies_Logo.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/7ab327a6.webp",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1970s.gif?raw=true",
+        "heroBackdropUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/afa4019c.webp",
+        "hideTitle": true,
+        "id": "folder-FXPDJY5T",
+        "sources": [
+          {
+            "filters": {
+              "releaseDateGte": "1970-01-01",
+              "releaseDateLte": "1979-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 500,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Movies 1970s",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "70s Movies",
+        "titleLogoUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/70s%20Movies/70s%20Movies_Logo.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1960s.gif?raw=true",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1960s.gif?raw=true",
+        "heroBackdropUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/backdrop/1960s.jpg?raw=true",
+        "hideTitle": true,
+        "id": "folder-NEW60SMO",
+        "sources": [
+          {
+            "filters": {
+              "releaseDateGte": "1960-01-01",
+              "releaseDateLte": "1969-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 500,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Movies 1960s",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "60s Movies",
+        "titleLogoUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/60s%20Movies/60s%20Movies_Logo.png"
+      },
+      {
+        "catalogSources": [],
+        "coverImageUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/cover/1950s.jpg?raw=true",
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/focused/1950s.gif?raw=true",
+        "heroBackdropUrl": "https://github.com/luckynumb3rs/stremio-perfect-setup/blob/main/collections/decades/backdrop/1950s.jpg?raw=true",
+        "hideTitle": true,
+        "id": "folder-NEW50SMO",
+        "sources": [
+          {
+            "filters": {
+              "releaseDateGte": "1950-01-01",
+              "releaseDateLte": "1959-12-31",
+              "voteAverageGte": 6,
+              "voteCountGte": 500,
+              "withOriginalLanguage": "en"
+            },
+            "mediaType": "MOVIE",
+            "provider": "tmdb",
+            "sortBy": "popularity.desc",
+            "title": "Most Popular Movies 1950s",
+            "tmdbSourceType": "DISCOVER"
+          }
+        ],
+        "tileShape": "LANDSCAPE",
+        "title": "50s Movies",
+        "titleLogoUrl": "https://raw.githubusercontent.com/ImKaptain/nuvio-assets/main/Misc/50s%20Movies/50s%20Movies_Logo.png"
+      }
+    ],
+    "id": "collection-y2hqbz5i-community",
+    "pinToTop": false,
+    "showAllTab": true,
+    "title": "Decades",
+    "viewMode": "FOLLOW_LAYOUT"
+  }
+]
