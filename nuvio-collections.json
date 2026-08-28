@@ -10,7 +10,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -23,7 +22,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -36,7 +34,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -50,7 +47,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -64,7 +60,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 1000,
@@ -78,7 +73,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 1000,
@@ -94,7 +88,6 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
         "focusGifUrl": "",
-        "heroVideoUrl": "",
         "titleLogoUrl": "https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/213-netflix/logos/color/213_color_1.png?raw=true",
         "coverImageUrl": "https://i.imgur.com/R1LOYMp.jpeg",
         "catalogSources": [],
@@ -108,7 +101,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -121,7 +113,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -134,7 +125,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -148,7 +138,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -162,7 +151,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 500,
@@ -176,7 +164,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 500,
@@ -206,7 +193,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -219,7 +205,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -232,7 +217,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -246,7 +230,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -260,7 +243,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 1000,
@@ -274,7 +256,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 1000,
@@ -290,7 +271,6 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "",
         "focusGifUrl": "",
-        "heroVideoUrl": "",
         "titleLogoUrl": "https://imkaptain.github.io/nuvio-assets/assets/images/f9b1d40a.webp",
         "coverImageUrl": "https://i.imgur.com/zrpgZy9.jpeg",
         "catalogSources": [],
@@ -304,7 +284,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -317,7 +296,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -330,7 +308,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -344,7 +321,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -358,7 +334,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 200,
@@ -372,7 +347,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 200,
@@ -402,7 +376,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -415,7 +388,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -428,7 +400,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -442,7 +413,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -456,7 +426,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 500,
@@ -470,7 +439,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 500,
@@ -500,7 +468,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -513,7 +480,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -526,7 +492,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -540,7 +505,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -554,7 +518,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 200,
@@ -568,7 +531,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 200,
@@ -598,7 +560,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -611,7 +572,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -624,7 +584,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -638,7 +597,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -652,7 +610,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 500,
@@ -666,7 +623,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 500,
@@ -696,7 +652,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -709,7 +664,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -722,7 +676,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -736,7 +689,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -750,7 +702,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 300,
@@ -764,7 +715,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 300,
@@ -794,7 +744,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -807,7 +756,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -820,7 +768,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -834,7 +781,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -848,7 +794,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 200,
@@ -862,7 +807,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 200,
@@ -892,7 +836,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -905,7 +848,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -918,7 +860,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -932,7 +873,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -946,7 +886,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 500,
@@ -960,7 +899,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 200,
@@ -990,7 +928,6 @@
           {
             "title": "New Movies",
             "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -1003,7 +940,6 @@
           {
             "title": "New Series",
             "sortBy": "first_air_date.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 5,
@@ -1016,7 +952,6 @@
           {
             "title": "Popular Movies",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 50,
@@ -1030,7 +965,6 @@
           {
             "title": "Popular Series",
             "sortBy": "popularity.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 50,
@@ -1044,7 +978,6 @@
           {
             "title": "Top Rated Movies",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -1058,7 +991,6 @@
           {
             "title": "Top Rated Series",
             "sortBy": "vote_average.desc",
-            "tmdbId": null,
             "filters": {
               "watchRegion": "US",
               "voteCountGte": 100,
@@ -1085,7 +1017,6 @@
     "pinToTop": true,
     "viewMode": "FOLLOW_LAYOUT",
     "showAllTab": false,
-    "backdropImageUrl": "",
     "focusGlowEnabled": false
   },
   {
