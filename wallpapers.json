@@ -1,4 +1,3 @@
-
 [
   {
     "location": "Black Rabbit",
@@ -8,6 +7,61 @@
   {
     "location": "Black Rabbit",
     "title": "Wallpaper 02",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/710081.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 03",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-962wrk.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 04",
     "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-9drd1k.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 05",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-d6qwkg.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 06",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-dgjqm3.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 07",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-e8zozo.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 08",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-l8v7kq.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 09",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-mdwyx8.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 10",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-mlg7qm.png"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 11",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-p8gp83.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 12",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-r2dl1w.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 13",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-x6o5ro.jpeg"
   }
 ]
