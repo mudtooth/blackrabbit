@@ -1,1 +1,13 @@
-[]
+
+[
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 01",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/675028.jpg"
+  },
+  {
+    "location": "Black Rabbit",
+    "title": "Wallpaper 02",
+    "url_img": "https://raw.githubusercontent.com/mudtooth/blackrabbit/main/wallpapers/wallhaven-9drd1k.jpg"
+  }
+]
